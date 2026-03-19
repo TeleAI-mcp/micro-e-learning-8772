@@ -1,2 +1,3 @@
-# micro-e-learning-8772
-Automated issue comment bot repository
+# Micro E Learning 8772
+
+Automated issue comment bot repository.
